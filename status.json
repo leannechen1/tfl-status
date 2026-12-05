@@ -1,0 +1,186 @@
+{
+  "fetchedAt": "2026-12-05T18:00:58Z",
+  "source": "TfL Unified API",
+  "lines": [
+    {
+      "id": "waterloo-city",
+      "name": "Waterloo & City",
+      "mode": "tube",
+      "status": "Planned Closure, Service Closed",
+      "severity": 4,
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Waterloo and City Line: Service will resume at 06:00 on Monday. ",
+      "good": false
+    },
+    {
+      "id": "windrush",
+      "name": "Windrush",
+      "mode": "overground",
+      "status": "Part Closure, Reduced Service",
+      "severity": 5,
+      "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate. WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon.",
+      "good": false
+    },
+    {
+      "id": "district",
+      "name": "District",
+      "mode": "tube",
+      "status": "Severe Delays",
+      "severity": 6,
+      "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway/Richmond due to train cancellations. Tickets are being accepted on Elizabeth line and South Western Railway services. GOOD SERVICE on the rest of the line. ",
+      "good": false
+    },
+    {
+      "id": "central",
+      "name": "Central",
+      "mode": "tube",
+      "status": "Minor Delays",
+      "severity": 9,
+      "reason": "Central Line: Minor delays due to train cancellations. ",
+      "good": false
+    },
+    {
+      "id": "metropolitan",
+      "name": "Metropolitan",
+      "mode": "tube",
+      "status": "Minor Delays",
+      "severity": 9,
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. ",
+      "good": false
+    },
+    {
+      "id": "bakerloo",
+      "name": "Bakerloo",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "dlr",
+      "name": "DLR",
+      "mode": "dlr",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth line",
+      "mode": "elizabeth-line",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "hammersmith-city",
+      "name": "Hammersmith & City",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "liberty",
+      "name": "Liberty",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "lioness",
+      "name": "Lioness",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "mildmay",
+      "name": "Mildmay",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "northern",
+      "name": "Northern",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "piccadilly",
+      "name": "Piccadilly",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "tram",
+      "name": "Tram",
+      "mode": "tram",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "weaver",
+      "name": "Weaver",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    }
+  ]
+}
