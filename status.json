@@ -1,0 +1,186 @@
+{
+  "fetchedAt": "2026-12-06T17:30:45Z",
+  "source": "TfL Unified API",
+  "lines": [
+    {
+      "id": "waterloo-city",
+      "name": "Waterloo & City",
+      "mode": "tube",
+      "status": "Planned Closure",
+      "severity": 4,
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+      "good": false
+    },
+    {
+      "id": "bakerloo",
+      "name": "Bakerloo",
+      "mode": "tube",
+      "status": "Part Closure",
+      "severity": 5,
+      "reason": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+      "good": false
+    },
+    {
+      "id": "district",
+      "name": "District",
+      "mode": "tube",
+      "status": "Part Closure",
+      "severity": 5,
+      "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+      "good": false
+    },
+    {
+      "id": "lioness",
+      "name": "Lioness",
+      "mode": "overground",
+      "status": "Part Closure, Reduced Service",
+      "severity": 5,
+      "reason": "LIONESS LINE: Sunday 6 December, a reduced service operates between Harrow & Wealdstone and Watford Junction. LIONESS LINE: Sunday 6 December, a reduced service will operate between Euston and South Hampstead, and the 2359 last train from Euston to Willesden Junction will not run. LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+      "good": false
+    },
+    {
+      "id": "mildmay",
+      "name": "Mildmay",
+      "mode": "overground",
+      "status": "Part Closure, Reduced Service",
+      "severity": 5,
+      "reason": "MILDMAY LINE: Sunday 6 December, a reduced service will operate between Camden Road and Willesden Junction (via West Hampstead). Some trains will be diverted after Camden Road to/from Willesden Junction (Low Level) via South Hampstead, Kilburn High Road, Queens Park and Kensal Green. MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+      "good": false
+    },
+    {
+      "id": "windrush",
+      "name": "Windrush",
+      "mode": "overground",
+      "status": "Part Closure, Reduced Service",
+      "severity": 5,
+      "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate. WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon.",
+      "good": false
+    },
+    {
+      "id": "central",
+      "name": "Central",
+      "mode": "tube",
+      "status": "Minor Delays",
+      "severity": 9,
+      "reason": "Central Line: Minor delays due to train cancellations. ",
+      "good": false
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "mode": "tube",
+      "status": "Minor Delays",
+      "severity": 9,
+      "reason": "Victoria Line: Minor delays due to train cancellations. ",
+      "good": false
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "dlr",
+      "name": "DLR",
+      "mode": "dlr",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth line",
+      "mode": "elizabeth-line",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "hammersmith-city",
+      "name": "Hammersmith & City",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "liberty",
+      "name": "Liberty",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "metropolitan",
+      "name": "Metropolitan",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "northern",
+      "name": "Northern",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "piccadilly",
+      "name": "Piccadilly",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "tram",
+      "name": "Tram",
+      "mode": "tram",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "weaver",
+      "name": "Weaver",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    }
+  ]
+}
