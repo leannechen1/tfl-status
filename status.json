@@ -1,0 +1,186 @@
+{
+  "fetchedAt": "2027-01-02T15:30:56Z",
+  "source": "TfL Unified API",
+  "lines": [
+    {
+      "id": "waterloo-city",
+      "name": "Waterloo & City",
+      "mode": "tube",
+      "status": "Planned Closure",
+      "severity": 4,
+      "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line. Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
+      "good": false
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth line",
+      "mode": "elizabeth-line",
+      "status": "Part Closure",
+      "severity": 5,
+      "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone. ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate.",
+      "good": false
+    },
+    {
+      "id": "piccadilly",
+      "name": "Piccadilly",
+      "mode": "tube",
+      "status": "Part Closure",
+      "severity": 5,
+      "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
+      "good": false
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "mode": "tube",
+      "status": "Minor Delays",
+      "severity": 9,
+      "reason": "Victoria Line: Minor delays due to train cancellations. ",
+      "good": false
+    },
+    {
+      "id": "bakerloo",
+      "name": "Bakerloo",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "central",
+      "name": "Central",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "dlr",
+      "name": "DLR",
+      "mode": "dlr",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "district",
+      "name": "District",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "hammersmith-city",
+      "name": "Hammersmith & City",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "liberty",
+      "name": "Liberty",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "lioness",
+      "name": "Lioness",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "metropolitan",
+      "name": "Metropolitan",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "mildmay",
+      "name": "Mildmay",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "northern",
+      "name": "Northern",
+      "mode": "tube",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "tram",
+      "name": "Tram",
+      "mode": "tram",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "weaver",
+      "name": "Weaver",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    },
+    {
+      "id": "windrush",
+      "name": "Windrush",
+      "mode": "overground",
+      "status": "Good Service",
+      "severity": 10,
+      "reason": "",
+      "good": true
+    }
+  ]
+}
